@@ -1,0 +1,63 @@
+// Every line the kiosk speaks. {amount} becomes a figure such as ₹2,000.
+// Drafts: a native speaker must check each language before the demo.
+export const languages = {
+  hi: {
+    code: 'hi-IN', name: 'हिन्दी',
+    greeting: 'नमस्ते। मैं बैंक का एआई सहायक हूँ। पैसे निकालने हैं या जमा करने हैं? माइक का बटन दबाइए और रकम बोलिए।',
+    confirm_withdraw: 'आपको {amount} निकालने हैं। सही है तो हरा बटन दबाइए। गलत है तो लाल बटन दबाइए।',
+    confirm_deposit: 'आपको {amount} जमा करने हैं। सही है तो हरा बटन दबाइए। गलत है तो लाल बटन दबाइए।',
+    done_withdraw: 'आपकी पर्ची तैयार है। पर्ची लेकर कैशियर के पास जाइए और वहीं दस्तखत कीजिए या अंगूठा लगाइए।',
+    done_deposit: 'आपकी पर्ची तैयार है। पर्ची और पैसे लेकर कैशियर के पास जाइए।',
+    not_understood: 'मुझे ठीक से समझ नहीं आया। माइक का बटन दबाकर फिर से बोलिए। जैसे, दो हज़ार रुपये निकालने हैं।',
+    low_balance: 'खाते में इतने पैसे नहीं हैं। माइक का बटन दबाकर कम रकम बोलिए।',
+    cancelled: 'ठीक है, रद्द कर दिया। माइक का बटन दबाकर फिर से बोलिए।',
+    call_staff: 'कोई बात नहीं। बैंक के कर्मचारी आपकी मदद करेंगे। कृपया यहीं रुकिए।',
+    error: 'मशीन में दिक्कत है। आपके खाते में कुछ नहीं बदला है। कृपया बैंक के कर्मचारी से मदद लीजिए।',
+    ui: { speak: 'बोलिए', listening: 'सुन रहे हैं', thinking: 'रुकिए', yes: 'सही है', no: 'गलत है', help: 'मदद', again: 'फिर सुनिए', withdraw: 'निकासी पर्ची', deposit: 'जमा पर्ची', print: 'पर्ची छापिए', finish: 'समाप्त', sign: 'दस्तखत या अंगूठा' },
+  },
+  ta: {
+    code: 'ta-IN', name: 'தமிழ்',
+    greeting: 'வணக்கம். நான் வங்கியின் ஏஐ உதவியாளர். பணம் எடுக்க வேண்டுமா, போட வேண்டுமா? மைக் பொத்தானை அழுத்தி, தொகையைச் சொல்லுங்கள்.',
+    confirm_withdraw: 'நீங்கள் {amount} எடுக்க வேண்டும். சரி என்றால் பச்சை பொத்தானை அழுத்துங்கள். தவறு என்றால் சிவப்பு பொத்தானை அழுத்துங்கள்.',
+    confirm_deposit: 'நீங்கள் {amount} போட வேண்டும். சரி என்றால் பச்சை பொத்தானை அழுத்துங்கள். தவறு என்றால் சிவப்பு பொத்தானை அழுத்துங்கள்.',
+    done_withdraw: 'உங்கள் சீட்டு தயார். சீட்டை எடுத்துக்கொண்டு காசாளரிடம் செல்லுங்கள். அங்கே கையெழுத்து போடுங்கள் அல்லது கைரேகை வையுங்கள்.',
+    done_deposit: 'உங்கள் சீட்டு தயார். சீட்டையும் பணத்தையும் எடுத்துக்கொண்டு காசாளரிடம் செல்லுங்கள்.',
+    not_understood: 'எனக்குச் சரியாகப் புரியவில்லை. மைக் பொத்தானை அழுத்தி மீண்டும் சொல்லுங்கள். உதாரணமாக, இரண்டாயிரம் ரூபாய் எடுக்க வேண்டும்.',
+    low_balance: 'கணக்கில் அவ்வளவு பணம் இல்லை. மைக் பொத்தானை அழுத்தி, குறைந்த தொகையைச் சொல்லுங்கள்.',
+    cancelled: 'சரி, ரத்து செய்துவிட்டேன். மைக் பொத்தானை அழுத்தி மீண்டும் சொல்லுங்கள்.',
+    call_staff: 'பரவாயில்லை. வங்கி ஊழியர் உங்களுக்கு உதவுவார். தயவுசெய்து இங்கேயே இருங்கள்.',
+    error: 'இயந்திரத்தில் கோளாறு உள்ளது. உங்கள் கணக்கில் எதுவும் மாறவில்லை. தயவுசெய்து வங்கி ஊழியரிடம் உதவி கேளுங்கள்.',
+    ui: { speak: 'பேசுங்கள்', listening: 'கேட்கிறேன்', thinking: 'காத்திருங்கள்', yes: 'சரி', no: 'தவறு', help: 'உதவி', again: 'மீண்டும் கேளுங்கள்', withdraw: 'பணம் எடுக்கும் சீட்டு', deposit: 'பணம் போடும் சீட்டு', print: 'சீட்டை அச்சிடுங்கள்', finish: 'முடிந்தது', sign: 'கையெழுத்து அல்லது கைரேகை' },
+  },
+  te: {
+    code: 'te-IN', name: 'తెలుగు',
+    greeting: 'నమస్కారం. నేను బ్యాంకు ఏఐ సహాయకుడిని. డబ్బు తీయాలా, జమ చేయాలా? మైక్ బటన్ నొక్కి, ఎంత డబ్బో చెప్పండి.',
+    confirm_withdraw: 'మీరు {amount} తీయాలి. సరైతే ఆకుపచ్చ బటన్ నొక్కండి. తప్పైతే ఎరుపు బటన్ నొక్కండి.',
+    confirm_deposit: 'మీరు {amount} జమ చేయాలి. సరైతే ఆకుపచ్చ బటన్ నొక్కండి. తప్పైతే ఎరుపు బటన్ నొక్కండి.',
+    done_withdraw: 'మీ స్లిప్ సిద్ధంగా ఉంది. స్లిప్ తీసుకుని క్యాషియర్ దగ్గరకు వెళ్ళండి. అక్కడ సంతకం చేయండి లేదా వేలిముద్ర వేయండి.',
+    done_deposit: 'మీ స్లిప్ సిద్ధంగా ఉంది. స్లిప్, డబ్బు తీసుకుని క్యాషియర్ దగ్గరకు వెళ్ళండి.',
+    not_understood: 'నాకు సరిగ్గా అర్థం కాలేదు. మైక్ బటన్ నొక్కి మళ్ళీ చెప్పండి. ఉదాహరణకు, రెండు వేల రూపాయలు తీయాలి.',
+    low_balance: 'ఖాతాలో అంత డబ్బు లేదు. మైక్ బటన్ నొక్కి, తక్కువ మొత్తం చెప్పండి.',
+    cancelled: 'సరే, రద్దు చేశాను. మైక్ బటన్ నొక్కి మళ్ళీ చెప్పండి.',
+    call_staff: 'పర్వాలేదు. బ్యాంకు సిబ్బంది మీకు సహాయం చేస్తారు. దయచేసి ఇక్కడే ఉండండి.',
+    error: 'యంత్రంలో సమస్య ఉంది. మీ ఖాతాలో ఏమీ మారలేదు. దయచేసి బ్యాంకు సిబ్బందిని సహాయం అడగండి.',
+    ui: { speak: 'మాట్లాడండి', listening: 'వింటున్నాను', thinking: 'ఆగండి', yes: 'సరే', no: 'తప్పు', help: 'సహాయం', again: 'మళ్ళీ వినండి', withdraw: 'డబ్బు తీసే స్లిప్', deposit: 'డబ్బు జమ స్లిప్', print: 'స్లిప్ ప్రింట్ చేయండి', finish: 'ముగించండి', sign: 'సంతకం లేదా వేలిముద్ర' },
+  },
+  en: {
+    code: 'en-IN', name: 'English',
+    greeting: 'Hello. I am the bank’s AI assistant. Do you want to take out money or put in money? Press the microphone button and say the amount.',
+    confirm_withdraw: 'You want to take out {amount}. If that is right, press the green button. If it is wrong, press the red button.',
+    confirm_deposit: 'You want to put in {amount}. If that is right, press the green button. If it is wrong, press the red button.',
+    done_withdraw: 'Your slip is ready. Take it to the cashier, and sign it or give your thumbprint there.',
+    done_deposit: 'Your slip is ready. Take the slip and your money to the cashier.',
+    not_understood: 'I did not understand that. Press the microphone button and say it again. For example, I want to take out two thousand rupees.',
+    low_balance: 'There is not enough money in the account. Press the microphone button and say a smaller amount.',
+    cancelled: 'All right, that is cancelled. Press the microphone button and say it again.',
+    call_staff: 'No problem. A member of staff will help you. Please wait here.',
+    error: 'The machine has a problem. Nothing has changed in your account. Please ask a member of staff for help.',
+    ui: { speak: 'Speak', listening: 'Listening', thinking: 'Please wait', yes: 'Yes, right', no: 'No, wrong', help: 'Help', again: 'Hear again', withdraw: 'Withdrawal slip', deposit: 'Deposit slip', print: 'Print slip', finish: 'Finish', sign: 'Signature or thumbprint' },
+  },
+};
+export const rupees = (n) => '₹' + n.toLocaleString('en-IN');
+export const line = (lang, key, amount) =>
+  languages[lang][key].replace('{amount}', amount == null ? '' : rupees(amount));

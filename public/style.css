@@ -1,0 +1,41 @@
+:root{--ink:#14213d;--blue:#1c4a94;--pale:#dce8f7;--paper:#fff;--yes:#0d7a35;--no:#bd1f1f;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;display:flex;flex-direction:column;background:var(--blue);color:#fff;font:500 22px/1.45 Mukta,"Mukta Malar","Baloo Tammudu 2","Noto Sans Devanagari","Noto Sans Tamil","Noto Sans Telugu",sans-serif}
+button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:5px solid #ffd23f;outline-offset:4px}
+button:disabled{opacity:.55;cursor:default}
+header{display:flex;align-items:center;gap:20px;padding:14px max(4vw,16px);font-size:17px}
+header p{margin:0;flex:1}
+#home{background:none;font-weight:800;font-size:22px;padding:8px 0}
+#help{background:#fff;color:var(--ink);font-weight:700;border-radius:8px;padding:10px 22px;font-size:20px}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(20px,4vh,44px);padding:16px max(4vw,16px) 36px;text-align:center}
+.langs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;flex:1;max-height:640px}
+.langs button{background:var(--paper);color:var(--ink);border-radius:14px;font-size:clamp(38px,8vw,92px);font-weight:800;line-height:1.3;min-height:140px}
+.langs button:active{background:var(--pale)}
+.say{margin:0 auto;font-size:clamp(24px,3.4vw,40px);font-weight:700;line-height:1.4;max-width:30em}
+.mic{align-self:center;width:clamp(180px,30vh,280px);aspect-ratio:1;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center}
+.mic svg{width:50%}
+.mic.on{background:#ffd23f;color:var(--ink);box-shadow:0 0 0 calc(var(--level,0)*46px) rgb(255 210 63/.35)}
+.word{font-size:32px;font-weight:800;margin:0}
+.amount{font-size:clamp(72px,15vw,168px);font-weight:800;line-height:1;margin:0}
+.notes{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:0;padding:0;list-style:none}
+.notes li{width:150px;height:68px;border-radius:5px;color:var(--ink);font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;border:2px solid rgb(255 255 255/.75)}
+.notes li::before{content:"";width:38px;height:38px;border-radius:50%;background:rgb(255 255 255/.5)}
+.notes .times{width:auto;background:none;border:0;color:#fff;font-size:36px;padding:0}.notes .times::before{display:none}
+.choice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1000px;width:100%;margin:0 auto}
+.choice button{min-height:150px;font-size:clamp(26px,4vw,44px);font-weight:800;display:flex;align-items:center;justify-content:center;gap:18px;border:4px solid #fff;padding:10px}
+.choice svg{width:64px;flex:none}
+.yes{background:var(--yes);border-radius:80px}.no{background:var(--no);border-radius:12px}
+.plain{align-self:center;background:none;border:3px solid #fff;border-radius:8px;padding:12px 28px;font-weight:700;font-size:24px}
+.row{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
+.row .plain:first-child{background:#fff;color:var(--ink)}
+.slip{background:#fff;color:#14213d;text-align:left;width:min(560px,100%);margin:0 auto;padding:24px 28px;font-size:19px;border-top:12px solid #ffd23f}
+.slip h2{margin:0;font-size:28px;line-height:1.25}.slip h2 small{display:block;font-size:19px;font-weight:500}
+.slip dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;margin:14px 0}.slip dd{margin:0;text-align:right;font-weight:700}
+.slip .big{font-size:40px;font-weight:800;margin:0}
+.slip .sign{margin-top:44px;border-top:2px solid;padding-top:4px;font-size:16px}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#slip{display:none}
+@media(max-width:600px){header p{font-size:14px;line-height:1.25}.notes li{width:104px;height:50px;font-size:21px}.notes li::before{width:26px;height:26px}.choice{gap:14px}.choice svg{width:40px}.choice button{min-height:120px;flex-direction:column;gap:4px}}
+@media print{body{display:block;background:#fff}header,main{display:none}#slip{display:block}.slip{margin:0;border-top:0}}
